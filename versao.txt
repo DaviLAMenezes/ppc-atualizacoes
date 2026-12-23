@@ -1,7 +1,15 @@
-versao_programa=1.0.27
+versao_programa=1.1.26
+programa_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/PPC.exe
+programa_sha256=d7f60db441d6587214a3d20c9bef72f6f460616c22ca9ace33da5282b096f82e
 pacote=1
 pacote_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote1.zip
 pacote_sha256=5dce9c0fb15c23da4bd1de64f74e363f5599a4a996ddacaa720ab2d346fa84f4
+novidades=PROGRAMA 1.1.26
+novidades=- Aba de créditos
+novidades=- Aviso de FIFA ON / OFF
+novidades=- Mostra quando o jogo está atualizado
+novidades=
+novidades=PACOTE 1
 novidades=- 164 seleções novas, na liga Internacional
 novidades=- Nomes em 19 idiomas
 novidades=- País, treinador e nome de estádio de cada uma
