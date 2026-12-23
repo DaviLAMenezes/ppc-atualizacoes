@@ -1,0 +1,9 @@
+pacote=3
+pacote_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote1.zip
+pacote_sha256=5dce9c0fb15c23da4bd1de64f74e363f5599a4a996ddacaa720ab2d346fa84f4
+pacote2_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote2.zip
+pacote2_sha256=81979761e83068b182307d71c8cc998066acd68537892e56169d587cc05200ce
+pacote3_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote3.zip
+pacote3_sha256=20e00bb73f1ce81f5c1e1effa404134e7da80e6c78218e5b9cead5608e8ebff4
+novidades=ATUALIZAÇÃO 3
+novidades=- Escudos nas 22 seleções que só tinham a bandeira: África do Sul, Bolívia, Bulgária, Camarões, Chile, Colômbia, Costa do Marfim, Egito, Equador, Eslovênia, Finlândia, Hungria, Índia, Nova Zelândia, Paraguai, Peru, Portugal, Romênia, Rússia, Suíça, Uruguai e Venezuela.
