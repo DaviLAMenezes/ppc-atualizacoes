@@ -1,0 +1,8 @@
+versao_programa=1.0.27
+pacote=1
+pacote_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote1.zip
+pacote_sha256=5dce9c0fb15c23da4bd1de64f74e363f5599a4a996ddacaa720ab2d346fa84f4
+novidades=- 164 seleções novas, na liga Internacional
+novidades=- Nomes em 19 idiomas
+novidades=- País, treinador e nome de estádio de cada uma
+novidades=- Ainda sem jogadores (não são jogáveis)
