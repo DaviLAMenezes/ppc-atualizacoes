@@ -1,6 +1,8 @@
-versao_programa=1.6.26
+versao_programa=1.6.1.26
 programa_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/PPC.exe
-programa_sha256=d82b1064edbf42beb699d6407449f60ad2f709447e6505513fa4bdb7a00c0dd8
+programa_sha256=dc81da02056e0c6353b6d34b87c79c64aa6528ff8a26a0a1dc4b6471bee82d71
+novidades=PROGRAMA 1.6.1.26
+novidades=- Corrigido: erro no Windows ao atualizar a DLC.
 novidades=PROGRAMA 1.6.26
 novidades=- Corrigido: carreira que fechava no primeiro dia de transferências, inclusive as já salvas.
 novidades=- Aba Problemas: confere arquivos, elenco salvo e fechamentos.

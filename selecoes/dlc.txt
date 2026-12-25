@@ -1,5 +1,5 @@
 versao=6
-programa_minimo=1.6.26
+programa_minimo=1.6.1.26
 tamanho=cerca de 26 MB
 aviso=Ainda sem uniformes: não jogue partida com as seleções novas.
 novidades=VERSÃO 6
