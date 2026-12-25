@@ -1,13 +1,8 @@
-versao_programa=1.5.26
+versao_programa=1.6.26
 programa_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/PPC.exe
-programa_sha256=75ab442e6cb86ee03d8413af3f0dc7b137a5985939690650844c07a21d574ed8
-# as chaves abaixo sao para quem ainda usa o PPC 1.3.26 ou anterior
-pacote=1
-pacote_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote1.zip
-pacote_sha256=5dce9c0fb15c23da4bd1de64f74e363f5599a4a996ddacaa720ab2d346fa84f4
-pacote_total=2
-pacote2_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/pacote2.zip
-pacote2_sha256=81979761e83068b182307d71c8cc998066acd68537892e56169d587cc05200ce
-novidades=PROGRAMA 1.5.26
-novidades=- Cores mais fortes e letras mais fáceis de ler.
-novidades=- O programa agora instala jogadores e outras tabelas direto dos pacotes: as próximas DLCs não precisam de um PPC novo.
+programa_sha256=d82b1064edbf42beb699d6407449f60ad2f709447e6505513fa4bdb7a00c0dd8
+novidades=PROGRAMA 1.6.26
+novidades=- Corrigido: carreira que fechava no primeiro dia de transferências, inclusive as já salvas.
+novidades=- Aba Problemas: confere arquivos, elenco salvo e fechamentos.
+novidades=- Aba Ajuda.
+novidades=- Voltar para a versão anterior e canal de testes (beta).

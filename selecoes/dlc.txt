@@ -1,0 +1,17 @@
+versao=6
+programa_minimo=1.6.26
+tamanho=cerca de 26 MB
+aviso=Ainda sem uniformes: não jogue partida com as seleções novas.
+novidades=VERSÃO 6
+novidades=- Todas as seleções entram nos amistosos internacionais.
+novidades=- Corrigido: seleções sem jogadores.
+novidades=- Depois de atualizar, comece uma carreira nova.
+vem=164 seleções que faltavam, em 19 idiomas
+vem=Escudos, bandeiras, bandeirões e mapas
+vem=Escudos nas 22 seleções originais que só tinham a bandeira
+vem=Estrelas pelo ranking da FIFA e top tier
+vem=Elencos provisórios, ainda sem uniformes
+arquivo=times.zip|5dce9c0fb15c23da4bd1de64f74e363f5599a4a996ddacaa720ab2d346fa84f4
+arquivo=imagens.zip|81979761e83068b182307d71c8cc998066acd68537892e56169d587cc05200ce
+arquivo=escudos.zip|20e00bb73f1ce81f5c1e1effa404134e7da80e6c78218e5b9cead5608e8ebff4
+arquivo=elencos.zip|2c7abd88cf44a8c0a72cae16945bfcfac9de1f89f3a0eb7d3f16d0f8b483b461

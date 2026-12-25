@@ -1,0 +1,7 @@
+pacotes=6
+programa_minimo=1.6.26
+tamanho=cerca de 26 MB
+aviso=Atualize o programa PPC para receber esta DLC.
+novidades=VERSÃO 6
+novidades=- Atualize o programa PPC (aba Atualizações, Programa PPC).
+vem=Seleções
