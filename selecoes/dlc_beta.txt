@@ -1,0 +1,6 @@
+versao=8
+aviso=TESTE: só Japão, Marrocos e Butão têm uniforme.
+novidades=VERSÃO 8 (beta)
+novidades=- Uniformes de teste para Japão, Marrocos e Butão.
+novidades=- Jogue com eles e mande o que achou.
+arquivo=uniformes.zip|38b63f2b1cfdabf126720c5aa1ec4bbaefcb1b3ef71baf1eacf853698dc114d3
