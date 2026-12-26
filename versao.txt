@@ -1,0 +1,14 @@
+versao_programa=1.7.26
+programa_url=https://raw.githubusercontent.com/DaviLAMenezes/ppc-atualizacoes/main/PPC.exe
+programa_sha256=708e5712a56f09a9c4258d409ca5d46ed3873fab2e9a8b74a060467a12d8d1f8
+novidades=PROGRAMA 1.7.26
+novidades=- O FIFA abre em janela, com botão de tela cheia no PPC.
+novidades=- O PPC não abre mais várias vezes.
+novidades=- Instala uniformes novos (DLC Seleções 8).
+novidades=PROGRAMA 1.6.1.26
+novidades=- Corrigido: erro no Windows ao atualizar a DLC.
+novidades=PROGRAMA 1.6.26
+novidades=- Corrigido: carreira que fechava no primeiro dia de transferências, inclusive as já salvas.
+novidades=- Aba Problemas: confere arquivos, elenco salvo e fechamentos.
+novidades=- Aba Ajuda.
+novidades=- Voltar para a versão anterior e canal de testes (beta).
